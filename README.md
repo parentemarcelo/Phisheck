@@ -5,7 +5,7 @@
 Phisheck is currently available on: 
 
 - **Chrome Web Store:** https://chromewebstore.google.com/detail/phisheck/idhkdfbjdpbfaagkdenpaobmhcjiekjp
-- **Firefox Store
+- **Firefox Store:** to be released
 
 Phisheck analysis every page you open with a machine-learning model that runs inside the
 extension. If a page looks like phishing, a red bar appears at the top of the page and the
