@@ -3,7 +3,9 @@
 **Phishing or malicious websites warnings for your browser, computed entirely on your computer.**
 
 Phisheck is currently available on: 
-Chrome Web Store: https://chromewebstore.google.com/detail/phisheck/idhkdfbjdpbfaagkdenpaobmhcjiekjp
+
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/phisheck/idhkdfbjdpbfaagkdenpaobmhcjiekjp
+- **Firefox Store
 
 Phisheck analysis every page you open with a machine-learning model that runs inside the
 extension. If a page looks like phishing, a red bar appears at the top of the page and the
@@ -34,7 +36,7 @@ requests: **no page address or content ever leaves your machine**.
 
 ## Privacy
 
-- **No network:** the extension runs locally only. All analysis done to the websites visited is done on your machine using the machine learning model. No data is uploaded.
+- **No network connection:** the extension runs locally only. All analysis done to the websites visited is done on your machine using the machine learning model. No data is uploaded.
 - **Everything is bundled:** the extension pages use the default Manifest V3 content security
   policy, so no remote code can run. The model ships inside the package as
   `models/model.json`.
