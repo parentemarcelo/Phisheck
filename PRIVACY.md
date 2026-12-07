@@ -67,4 +67,4 @@ of this policy.
 
 ## Contact
 
-Questions and reports: <https://github.com/parentemarcelo/Phisheck/issues>
+Questions and reports: <team@phisheck.com>
